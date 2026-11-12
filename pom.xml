@@ -27,6 +27,22 @@
             <version>26.7.0</version>
         </dependency>
 
+        <!-- Motor de JasperReports para generar los reportes y PDFs -->
+        <dependency>
+            <groupId>net.sf.jasperreports</groupId>
+            <artifactId>jasperreports</artifactId>
+            <version>6.21.3</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.toedter</groupId>
+            <artifactId>jcalendar</artifactId>
+            <version>1.4</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.github.librepdf</groupId><artifactId>openpdf</artifactId><version>1.3.32</version>
+        </dependency>
     </dependencies>
 
     <build>
