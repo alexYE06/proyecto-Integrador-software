@@ -108,6 +108,24 @@ public class ServiciosBackendView extends JPanel {
         });
         pnlMenu.add(itemRegistrarOperador);
 
+        JPanel itemConsulta01 = crearItemMenu("🔍", "Consulta 01 (Alertas)", false, false);
+        itemConsulta01.addMouseListener(new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                new Consulta01().setVisible(true);
+            }
+        });
+        pnlMenu.add(itemConsulta01);
+
+        JPanel itemConsulta02 = crearItemMenu("📄", "Consulta 02 (Despacho PDF)", false, false);
+        itemConsulta02.addMouseListener(new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                new Consulta02().setVisible(true);
+            }
+        });
+        pnlMenu.add(itemConsulta02);
+
         pnlSidebar.add(pnlMenu, BorderLayout.CENTER);
 
         // Perfil bottom
@@ -206,10 +224,10 @@ public class ServiciosBackendView extends JPanel {
         pnlCards.setOpaque(false);
         pnlCards.setPreferredSize(new Dimension(0, 100));
         
-        pnlCards.add(crearServicioCard("WebSockets / telemetría", "Conectado", "80 canales · <100 ms"));
+        pnlCards.add(crearServicioCard("WebSockets / telemetría", "Simulado", "Sin conexión WebSocket real"));
         pnlCards.add(crearServicioCard("Gateway SMS → PNP", "Operativo", "Acuse automático de entrega"));
         pnlCards.add(crearServicioCard("SMTP → Gerencia", "Operativo", "Columna de salida cifrada TLS"));
-        pnlCards.add(crearServicioCard("Almacenamiento de evidencias", "Cifrado", "AES-256 · marca de agua"));
+        pnlCards.add(crearServicioCard("Almacenamiento de evidencias", "Prototipo", "Cifrado aún no implementado"));
         
         pnlCuerpo.add(pnlCards, BorderLayout.NORTH);
 

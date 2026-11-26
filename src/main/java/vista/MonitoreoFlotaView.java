@@ -111,6 +111,24 @@ public class MonitoreoFlotaView extends JPanel {
         });
         pnlMenu.add(itemRegistrarOperador);
 
+        JPanel itemConsulta01 = crearItemMenu("🔍", "Consulta 01 (Alertas)", false, false);
+        itemConsulta01.addMouseListener(new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                new Consulta01().setVisible(true);
+            }
+        });
+        pnlMenu.add(itemConsulta01);
+
+        JPanel itemConsulta02 = crearItemMenu("📄", "Consulta 02 (Despacho PDF)", false, false);
+        itemConsulta02.addMouseListener(new MouseAdapter() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                new Consulta02().setVisible(true);
+            }
+        });
+        pnlMenu.add(itemConsulta02);
+
         pnlSidebar.add(pnlMenu, BorderLayout.CENTER);
 
         // Perfil bottom
@@ -164,7 +182,7 @@ public class MonitoreoFlotaView extends JPanel {
         JLabel lblTitulo = new JLabel("Monitoreo en tiempo real");
         lblTitulo.setFont(new Font("SansSerif", Font.BOLD, 22));
         lblTitulo.setForeground(new Color(15, 23, 42));
-        JLabel lblSub = new JLabel("80 unidades · latencia WebSocket < 100 ms · Callao");
+        JLabel lblSub = new JLabel("PROTOTIPO: unidades, mapa y latencias simuladas · Callao");
         lblSub.setFont(new Font("SansSerif", Font.PLAIN, 11));
         lblSub.setForeground(new Color(148, 163, 184));
         pnlHeaderTit.add(lblTitulo);
